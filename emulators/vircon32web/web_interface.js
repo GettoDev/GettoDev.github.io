@@ -71,6 +71,30 @@ Module.onRuntimeInitialized = function() {
     }
 };
 
+// Overlay "Cargando juego..." mientras se descarga/parsea una ROM.
+// Se muestra al iniciar loadRom() y se oculta cuando el C++ notifica
+// "Cartucho cargado..." via updateEmulatorStatus, o tras un fallback.
+window.showRomLoading = function() {
+    var loading = document.getElementById('loading');
+    if (!loading) return;
+    loading.innerHTML = '<div class="w-10 h-10 border-3 border-secondary border-t-accent rounded-full animate-spin"></div>' +
+        '<span style="color:#cccacc">Cargando juego... / Loading game...</span>';
+    loading.style.display = 'flex';
+};
+
+window.hideRomLoading = function() {
+    if (window.__romLoadingTimer) {
+        clearTimeout(window.__romLoadingTimer);
+        window.__romLoadingTimer = null;
+    }
+    var loading = document.getElementById('loading');
+    if (loading) loading.style.display = 'none';
+};
+
+function armRomLoadingFallback() {
+    window.__romLoadingTimer = setTimeout(window.hideRomLoading, 8000);
+}
+
 function setupFileUpload() {
     const memoryCardInput = document.getElementById('memoryCardInput');
     if (memoryCardInput) {
@@ -116,6 +140,8 @@ function handleFileSelect(event) {
     if (!file) return;
 
     console.log('Loading ROM:', file.name);
+    window.showRomLoading();
+    armRomLoadingFallback();
 
     const reader = new FileReader();
     reader.onload = function(e) {
@@ -141,6 +167,8 @@ function loadMemoryCardFile(event) {
 
 window.loadRom = function(url) {
     console.log('Loading ROM from URL:', url);
+    window.showRomLoading();
+    armRomLoadingFallback();
 
     fetch(url)
         .then(response => {
@@ -155,6 +183,7 @@ window.loadRom = function(url) {
         })
         .catch(error => {
             console.error('Error loading ROM:', error);
+            window.hideRomLoading();
             if (window.updateEmulatorStatus) {
                 window.updateEmulatorStatus('Error al cargar ROM: ' + error.message);
             }

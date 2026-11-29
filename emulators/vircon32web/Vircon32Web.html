@@ -180,7 +180,7 @@
 </div>
 
 <!-- Emulator status bridge — debe ejecutarse ANTES que Vircon32Web.js -->
-<script>function updateStatus(t){var u=document.getElementById("status");u&&(u.textContent=t)}window.updateEmulatorStatus=updateStatus</script>
+<script>function updateStatus(t){var u=document.getElementById("status");u&&(u.textContent=t);if(/cartucho cargado/i.test(t)&&window.hideRomLoading){window.hideRomLoading()}}window.updateEmulatorStatus=updateStatus</script>
 
 <!-- Mobile menu toggle -->
 <script>
