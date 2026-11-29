@@ -1,4 +1,12 @@
 node_modules/
-package-lock.json
-input.css
-tailwind.config.js
+
+# Secretos / configuración local (NUNCA versionar)
+*.local.php
+config.local.php
+.env
+.env.*
+
+# SO / editores
+Thumbs.db
+.DS_Store
+desktop.ini
