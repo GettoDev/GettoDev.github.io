@@ -9,6 +9,9 @@ config.local.php
 # Backend PHP (vive en el servidor alwaysdata, no en este repo estatico)
 *.php
 
+# Assets de audio locales de nullpointer (no versionar)
+games/nullpointer/audio/
+
 # SO / editores
 Thumbs.db
 .DS_Store
