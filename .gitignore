@@ -6,6 +6,9 @@ config.local.php
 .env
 .env.*
 
+# Backend PHP (vive en el servidor alwaysdata, no en este repo estatico)
+*.php
+
 # SO / editores
 Thumbs.db
 .DS_Store
