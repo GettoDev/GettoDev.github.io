@@ -22,7 +22,7 @@ async function main() {
   setProgress(10, 'Loading WASM module...');
   let mod;
   try {
-    mod = await import('./pkg/palugo.js');
+    mod = await import('./pkg/palugo.js?v=20261129215407');
   } catch (e) {
     fail('No se encontro el build WASM. Ejecuta Rust/build-web.ps1 primero.\n(' + (e && e.message ? e.message : e) + ')');
     return;

@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
 <title>PALUGO</title>
+<link rel="icon" href="data:,">
 <style>
   html, body {
     margin: 0;
@@ -23,25 +24,6 @@
   #palugo-window canvas {
     image-rendering: pixelated;
     background: #000;
-  }
-  /* Force PALUGO canvas centered: the WASM engine injects its own
-     wrapper/canvas with inline layout that can anchor left inside iframes */
-  #palugo-window,
-  .palugo-wrapper {
-    display: flex !important;
-    align-items: center !important;
-    justify-content: center !important;
-  }
-  #palugo-window canvas,
-  #palugo-canvas {
-    position: relative !important;
-    left: auto !important;
-    right: auto !important;
-    top: auto !important;
-    bottom: auto !important;
-    margin-left: auto !important;
-    margin-right: auto !important;
-    transform: none !important;
   }
   #palugo-preload {
     position: fixed;
