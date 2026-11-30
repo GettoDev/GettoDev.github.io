@@ -34,7 +34,6 @@ window.GAMES_DATA = [
     "id": "neondirective",
     "title": "Neon Directive",
     "category": "released",
-    "disabled": true,
     "thumbnail": "assets/thumbs/neondirective.png",
     "iframe": "games/neondirective/index.html",
     "descEn": "Play Neon Directive for free! A fast-paced retro arcade action game with vibrant neon aesthetics. Test your reflexes and master the game!",
