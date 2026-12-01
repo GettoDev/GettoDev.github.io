@@ -240,6 +240,19 @@
         <priority>0.6</priority>
     </url>
 
+    <!-- Pugo32 Virtual Console -->
+    <url>
+        <loc>https://gettodev.github.io/pugo32.html</loc>
+        <lastmod>2026-12-01</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+        <image:image>
+            <image:loc>https://gettodev.github.io/assets/pugo32/pugo32-logo.png</image:loc>
+            <image:title>Pugo32 Virtual Console</image:title>
+            <image:caption>Pugo32 - Consola virtual 2D en Rust con CPU RISC-V</image:caption>
+        </image:image>
+    </url>
+
     <!-- Guestbook Page -->
     <url>
         <loc>https://gettodev.github.io/guestbook.html</loc>

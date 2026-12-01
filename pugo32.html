@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-en="Pugo32 - Virtual Console | GettoDev" data-es="Pugo32 - Consola Virtual | GettoDev">Pugo32 - Virtual Console</title>
+    <meta name="description"
+        data-en="Pugo32 is a 2D virtual console written in Rust. RISC-V 32-bit CPU, EferveGPU 2D graphics, PSound audio system with 32 voices and 8 FM channels, BPU physics unit, DMA, and full determinism."
+        data-es="Pugo32 es una consola virtual 2D escrita en Rust. CPU RISC-V 32-bit, gráficos 2D EferveGPU, sistema de audio PSound con 32 voces y 8 canales FM, unidad de física BPU, DMA y determinismo total."
+        content="Pugo32 is a 2D virtual console written in Rust. RISC-V 32-bit CPU, EferveGPU 2D graphics, PSound audio system with 32 voices and 8 FM channels, BPU physics unit, DMA, and full determinism.">
+    <meta name="keywords"
+        data-en="pugo32, virtual console, rust, risc-v, emulator, retro console, 2d console, game development"
+        data-es="pugo32, consola virtual, rust, risc-v, emulador, consola retro, consola 2d, desarrollo de juegos"
+        content="pugo32, virtual console, rust, risc-v, emulator, retro console, 2d console, game development">
+    <meta name="author" content="GettoDev">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://gettodev.github.io/pugo32.html">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://gettodev.github.io/pugo32.html">
+    <meta property="og:title" data-en="Pugo32 - Virtual Console | GettoDev" data-es="Pugo32 - Consola Virtual | GettoDev" content="Pugo32 - Virtual Console | GettoDev">
+    <meta property="og:description"
+        data-en="A 2D virtual console written in Rust with RISC-V CPU, EferveGPU graphics, PSound audio, and BPU physics"
+        data-es="Una consola virtual 2D escrita en Rust con CPU RISC-V, gráficos EferveGPU, audio PSound y física BPU"
+        content="A 2D virtual console written in Rust with RISC-V CPU, EferveGPU graphics, PSound audio, and BPU physics">
+    <meta property="og:image" content="https://gettodev.github.io/assets/pugo32/pugo32-logo.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://gettodev.github.io/pugo32.html">
+    <meta property="twitter:title" data-en="Pugo32 - Virtual Console | GettoDev" data-es="Pugo32 - Consola Virtual | GettoDev" content="Pugo32 - Virtual Console | GettoDev">
+    <meta property="twitter:description"
+        data-en="A 2D virtual console written in Rust with RISC-V CPU, EferveGPU graphics, PSound audio, and BPU physics"
+        data-es="Una consola virtual 2D escrita en Rust con CPU RISC-V, gráficos EferveGPU, audio PSound y física BPU"
+        content="A 2D virtual console written in Rust with RISC-V CPU, EferveGPU graphics, PSound audio, and BPU physics">
+    <meta property="twitter:image" content="https://gettodev.github.io/assets/pugo32/pugo32-logo.png">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/webp" href="assets/ui/favicon.webp">
+    <link rel="apple-touch-icon" href="assets/ui/apple-touch-icon.webp">
+
+    <link rel="stylesheet" href="output.css">
+
+    <!-- Schema.org Markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Pugo32",
+        "description": "2D virtual console written in Rust with RISC-V 32-bit CPU, EferveGPU graphics, PSound audio, BPU physics, and full determinism",
+        "url": "https://gettodev.github.io/pugo32.html",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "Windows, Linux, macOS",
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD"
+        },
+        "author": {
+            "@type": "Organization",
+            "name": "GettoDev",
+            "url": "https://gettodev.github.io"
+        }
+    }
+    </script>
+</head>
+
+<body class="bg-dark text-secondary font-sans">
+    <!-- Keep Android Open Banner -->
+    <script src="https://keepandroidopen.org/banner.js"></script>
+
+    <!-- Navigation -->
+    <nav class="bg-dark/95 backdrop-blur-sm sticky top-0 z-50 border-b border-primary/30">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex items-center space-x-8">
+                    <a href="index.html" class="text-secondary font-bold text-2xl hover:text-accent transition-colors">GettoDev</a>
+                    <div class="hidden md:flex space-x-8">
+                        <a href="index.html" data-en="Home" data-es="Inicio" class="text-secondary hover:text-accent transition-colors text-lg">Home</a>
+                        <a href="about-us.html" data-en="About" data-es="Nosotros" class="text-secondary hover:text-accent transition-colors text-lg">About</a>
+                        <div class="relative group">
+                            <button data-en="Legacy Games" data-es="Juegos Legados" class="text-secondary hover:text-accent transition-colors text-lg">Legacy Games</button>
+                            <div class="absolute left-0 mt-2 w-48 bg-dark/95 backdrop-blur-sm rounded-xl border border-primary/30 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all z-50">
+                                <a href="maidhen.html" class="block px-4 py-3 text-secondary hover:bg-primary/30 hover:text-accent transition-colors text-lg">Maidhen</a>
+                                <a href="pies-frescos.html" class="block px-4 py-3 text-secondary hover:bg-primary/30 hover:text-accent transition-colors text-lg">Pies Frescos</a>
+                            </div>
+                        </div>
+                        <a href="pugo32.html" data-en="Pugo32" data-es="Pugo32" class="text-secondary hover:text-accent transition-colors text-lg">Pugo32</a>
+                        <div class="relative group">
+                            <button data-en="Emulators" data-es="Emuladores" class="text-secondary hover:text-accent transition-colors text-lg">Emulators</button>
+                            <div class="absolute left-0 mt-2 w-48 bg-dark/95 backdrop-blur-sm rounded-xl border border-primary/30 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all z-50">
+                                <a href="emulators/vircon32web/Vircon32Web.html" class="block px-4 py-3 text-secondary hover:bg-primary/30 hover:text-accent transition-colors text-lg">Vircon32</a>
+                            </div>
+                        </div>
+                        <a href="guestbook.html" data-en="Guestbook" data-es="Libro de Visitas" class="text-secondary hover:text-accent transition-colors text-lg">Guestbook</a>
+                        <a href="contact.html" data-en="Contact" data-es="Contacto" class="text-secondary hover:text-accent transition-colors text-lg">Contact</a>
+                    </div>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <div class="hidden md:flex items-center space-x-2">
+                        <button onclick="setLanguage('en')" class="px-3 py-1 text-sm font-semibold rounded-lg bg-primary/30 hover:bg-primary/50 text-secondary transition-colors">EN</button>
+                        <button onclick="setLanguage('es')" class="px-3 py-1 text-sm font-semibold rounded-lg bg-primary/30 hover:bg-primary/50 text-secondary transition-colors">ES</button>
+                    </div>
+                    <button id="mobile-menu-btn" class="md:hidden text-secondary hover:text-accent transition-colors">
+                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-dark/95 backdrop-blur-sm border-t border-primary/30">
+            <div class="px-4 py-4 space-y-2">
+                <a href="index.html" data-en="Home" data-es="Inicio" class="block text-secondary hover:text-accent transition-colors text-lg py-2">Home</a>
+                <a href="about-us.html" data-en="About" data-es="Nosotros" class="block text-secondary hover:text-accent transition-colors text-lg py-2">About</a>
+                <div class="py-2">
+                    <span data-en="Legacy Games" data-es="Juegos Legados" class="text-secondary text-lg font-semibold">Legacy Games</span>
+                    <div class="pl-4 mt-2 space-y-2">
+                        <a href="maidhen.html" class="block text-secondary hover:text-accent transition-colors text-lg">Maidhen</a>
+                        <a href="pies-frescos.html" class="block text-secondary hover:text-accent transition-colors text-lg">Pies Frescos</a>
+                    </div>
+                </div>
+                <a href="pugo32.html" data-en="Pugo32" data-es="Pugo32" class="block text-secondary hover:text-accent transition-colors text-lg py-2">Pugo32</a>
+                <div class="py-2">
+                    <span data-en="Emulators" data-es="Emuladores" class="text-secondary text-lg font-semibold">Emulators</span>
+                    <div class="pl-4 mt-2 space-y-2">
+                        <a href="emulators/vircon32web/Vircon32Web.html" class="block text-secondary hover:text-accent transition-colors text-lg">Vircon32</a>
+                    </div>
+                </div>
+                <a href="guestbook.html" data-en="Guestbook" data-es="Libro de Visitas" class="block text-secondary hover:text-accent transition-colors text-lg py-2">Guestbook</a>
+                <a href="contact.html" data-en="Contact" data-es="Contacto" class="block text-secondary hover:text-accent transition-colors text-lg py-2">Contact</a>
+                <div class="flex items-center space-x-2 pt-4 border-t border-primary/30">
+                    <button onclick="setLanguage('en')" class="px-3 py-1 text-sm font-semibold rounded-lg bg-primary/30 hover:bg-primary/50 text-secondary transition-colors">EN</button>
+                    <button onclick="setLanguage('es')" class="px-3 py-1 text-sm font-semibold rounded-lg bg-primary/30 hover:bg-primary/50 text-secondary transition-colors">ES</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+        <section class="text-center mb-20">
+            <h1 data-en="Pugo32" data-es="Pugo32" class="text-6xl font-bold text-secondary mb-6 bg-gradient-to-r from-purple-500 via-pink-500 to-cyan-400 bg-clip-text text-transparent">Pugo32</h1>
+            <p data-en="2D Virtual Console written in Rust" data-es="Consola Virtual 2D escrita en Rust" class="text-2xl text-light">2D Virtual Console written in Rust</p>
+            <p class="text-light mt-4 max-w-3xl mx-auto" data-en="A fully deterministic 2D virtual console with RISC-V CPU, custom GPU, advanced audio system, physics unit, and complete game development toolkit." data-es="Una consola virtual 2D totalmente determinista con CPU RISC-V, GPU personalizada, sistema de audio avanzado, unidad de física y kit completo de desarrollo de juegos.">A fully deterministic 2D virtual console with RISC-V CPU, custom GPU, advanced audio system, physics unit, and complete game development toolkit.</p>
+        </section>
+
+        <!-- Hardware Specifications -->
+        <section class="mb-20">
+            <h2 data-en="Hardware Specifications" data-es="Especificaciones de Hardware" class="text-4xl font-bold text-secondary mb-12 text-center">Hardware Specifications</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- CPU -->
+                <div class="bg-primary/20 backdrop-blur-sm rounded-3xl p-8 border border-primary/30 hover:bg-primary/40 transition-all">
+                    <h3 class="text-2xl font-bold text-secondary mb-4" data-en="CPU" data-es="CPU">CPU</h3>
+                    <ul class="space-y-2 text-light">
+                        <li>• RISC-V 32-bit (RV32IMACF)</li>
+                        <li>• 133 MHz clock speed</li>
+                        <li>• Floating point (F) extension</li>
+                        <li>• Atomics (A) extension</li>
+                        <li>• Compressed (C) instructions</li>
+                        <li>• Multiplication (M) extension</li>
+                    </ul>
+                </div>
+
+                <!-- GPU -->
+                <div class="bg-primary/20 backdrop-blur-sm rounded-3xl p-8 border border-primary/30 hover:bg-primary/40 transition-all">
+                    <h3 class="text-2xl font-bold text-secondary mb-4" data-en="EferveGPU" data-es="EferveGPU">EferveGPU</h3>
+                    <ul class="space-y-2 text-light">
+                        <li>• 2D graphics processor</li>
+                        <li>• 320x240 resolution (60 Hz)</li>
+                        <li>• Double buffering</li>
+                        <li>• Hardware sprites (8bpp/4bpp)</li>
+                        <li>• Tile layers</li>
+                        <li>• BLIT operations with transparency</li>
+                        <li>• CLEAR, RECT, SPRITE commands</li>
+                    </ul>
+                </div>
+
+                <!-- Audio -->
+                <div class="bg-primary/20 backdrop-blur-sm rounded-3xl p-8 border border-primary/30 hover:bg-primary/40 transition-all">
+                    <h3 class="text-2xl font-bold text-secondary mb-4" data-en="PSound" data-es="PSound">PSound</h3>
+                    <ul class="space-y-2 text-light">
+                        <li>• 32 voice channels</li>
+                        <li>• PCM8/PCM16/ADPCM formats</li>
+                        <li>• 8 FM synthesis channels</li>
+                        <li>• Stereo output</li>
+                        <li>• Echo effect</li>
+                        <li>• 48 kHz sample rate</li>
+                        <li>• Hardware volume/pan control</li>
+                    </ul>
+                </div>
+
+                <!-- BPU -->
+                <div class="bg-primary/20 backdrop-blur-sm rounded-3xl p-8 border border-primary/30 hover:bg-primary/40 transition-all">
+                    <h3 class="text-2xl font-bold text-secondary mb-4" data-en="BPU" data-es="BPU">BPU</h3>
+                    <ul class="space-y-2 text-light">
+                        <li>• Physics processing unit</li>
+                        <li>• Ballistic movement</li>
+                        <li>• Orbital rotation</li>
+                        <li>• Circle collision detection</li>
+                        <li>• 64-target collision masks</li>
+                        <li>• Up to 8,192 entities</li>
+                        <li>• Deterministic physics</li>
+                    </ul>
+                </div>
+
+                <!-- DMA -->
+                <div class="bg-primary/20 backdrop-blur-sm rounded-3xl p-8 border border-primary/30 hover:bg-primary/40 transition-all">
+                    <h3 class="text-2xl font-bold text-secondary mb-4" data-en="DMA Controller" data-es="Controlador DMA">DMA Controller</h3>
+                    <ul class="space-y-2 text-light">
+                        <li>• 4 DMA channels</li>
+                        <li>• RAM ↔ VRAM transfers</li>
+                        <li>• Cartridge ↔ RAM streaming</li>
+                        <li>• Sound RAM access</li>
+                        <li>• 512-byte block publishing</li>
+                        <li>• Snapshot for overlapping transfers</li>
+                        <li>• Priority arbitration</li>
+                    </ul>
+                </div>
+
+                <!-- Memory -->
+                <div class="bg-primary/20 backdrop-blur-sm rounded-3xl p-8 border border-primary/30 hover:bg-primary/40 transition-all">
+                    <h3 class="text-2xl font-bold text-secondary mb-4" data-en="Memory" data-es="Memoria">Memory</h3>
+                    <ul class="space-y-2 text-light">
+                        <li>• 32 MB main RAM</li>
+                        <li>• 8 MB VRAM</li>
+                        <li>• 8 MB Sound RAM</li>
+                        <li>• 128 MB Cartridge (read-only)</li>
+                        <li>• 32 KB SRAM</li>
+                        <li>• 32 MiB Memory Card</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features -->
+        <section class="mb-20">
+            <h2 data-en="Key Features" data-es="Características Principales" class="text-4xl font-bold text-secondary mb-12 text-center">Key Features</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-primary/20 backdrop-blur-sm rounded-3xl p-8 border border-primary/30">
+                    <h3 class="text-2xl font-bold text-secondary mb-4" data-en="Full Determinism" data-es="Determinismo Total">Full Determinism</h3>
+                    <p class="text-light" data-en="Every aspect of Pugo32 is deterministic. Same input produces same output, enabling perfect savestates, replay systems, and reproducible gameplay." data-es="Cada aspecto de Pugo32 es determinista. La misma entrada produce la misma salida, permitiendo savestates perfectos, sistemas de replay y gameplay reproducible.">Every aspect of Pugo32 is deterministic. Same input produces same output, enabling perfect savestates, replay systems, and reproducible gameplay.</p>
+                </div>
+
+                <div class="bg-primary/20 backdrop-blur-sm rounded-3xl p-8 border border-primary/30">
+                    <h3 class="text-2xl font-bold text-secondary mb-4" data-en="Savestates" data-es="Savestates">Savestates</h3>
+                    <p class="text-light" data-en="Complete machine state serialization. Save and load the entire console state including CPU, memory, GPU, audio, DMA, BPU, and scheduler." data-es="Serialización completa del estado de la máquina. Guarda y carga el estado completo de la consola incluyendo CPU, memoria, GPU, audio, DMA, BPU y scheduler.">Complete machine state serialization. Save and load the entire console state including CPU, memory, GPU, audio, DMA, BPU, and scheduler.</p>
+                </div>
+
+                <div class="bg-primary/20 backdrop-blur-sm rounded-3xl p-8 border border-primary/30">
+                    <h3 class="text-2xl font-bold text-secondary mb-4" data-en=".p32 Cartridge Format" data-es="Formato de Cartucho .p32">.p32 Cartridge Format</h3>
+                    <p class="text-light" data-en="Custom cartridge format with header, segments, resources, and CRC32 checksums. Supports code, data, and assets in a single file." data-es="Formato de cartucho personalizado con cabecera, segmentos, recursos y checksums CRC32. Soporta código, datos y assets en un solo archivo.">Custom cartridge format with header, segments, resources, and CRC32 checksums. Supports code, data, and assets in a single file.</p>
+                </div>
+
+                <div class="bg-primary/20 backdrop-blur-sm rounded-3xl p-8 border border-primary/30">
+                    <h3 class="text-2xl font-bold text-secondary mb-4" data-en="RISC-V Ecosystem" data-es="Ecosistema RISC-V">RISC-V Ecosystem</h3>
+                    <p class="text-light" data-en="Built on the open RISC-V architecture. Games are written in Rust and compiled to riscv32imac-unknown-none-elf, leveraging the entire Rust ecosystem." data-es="Construido sobre la arquitectura abierta RISC-V. Los juegos se escriben en Rust y se compilan a riscv32imac-unknown-none-elf, aprovechando todo el ecosistema de Rust.">Built on the open RISC-V architecture. Games are written in Rust and compiled to riscv32imac-unknown-none-elf, leveraging the entire Rust ecosystem.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technical Stack -->
+        <section class="mb-20">
+            <h2 data-en="Technical Stack" data-es="Stack Tecnológico" class="text-4xl font-bold text-secondary mb-12 text-center">Technical Stack</h2>
+            
+            <div class="bg-primary/20 backdrop-blur-sm rounded-3xl p-8 border border-primary/30">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="text-xl font-bold text-secondary mb-4" data-en="Core Crates" data-es="Crates Principales">Core Crates</h3>
+                        <ul class="space-y-2 text-light">
+                            <li>• <strong>pugo32-core</strong>: CPU, memory, devices, scheduler</li>
+                            <li>• <strong>pugo32-emu</strong>: Window, input, audio, menu</li>
+                            <li>• <strong>pugo32-sdk</strong>: Game development API</li>
+                            <li>• <strong>pugo32-tools</strong>: Compilation and packaging</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-secondary mb-4" data-en="Dependencies" data-es="Dependencias">Dependencies</h3>
+                        <ul class="space-y-2 text-light">
+                            <li>• Rust (stable)</li>
+                            <li>• winit (windowing)</li>
+                            <li>• pixels (rendering)</li>
+                            <li>• cpal (audio)</li>
+                            <li>• RISC-V toolchain (xPack)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Development Status -->
+        <section class="mb-20">
+            <h2 data-en="Development Status" data-es="Estado de Desarrollo" class="text-4xl font-bold text-secondary mb-12 text-center">Development Status</h2>
+            
+            <div class="bg-primary/20 backdrop-blur-sm rounded-3xl p-8 border border-primary/30">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                    <div>
+                        <div class="text-5xl font-bold text-accent mb-2">88/88</div>
+                        <p class="text-light" data-en="RISC-V tests passed" data-es="Tests RISC-V pasados">RISC-V tests passed</p>
+                    </div>
+                    <div>
+                        <div class="text-5xl font-bold text-accent mb-2">100%</div>
+                        <p class="text-light" data-en="Deterministic execution" data-es="Ejecución determinista">Deterministic execution</p>
+                    </div>
+                    <div>
+                        <div class="text-5xl font-bold text-accent mb-2">6/6</div>
+                        <p class="text-light" data-en="Major systems implemented" data-es="Sistemas principales implementados">Major systems implemented</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Future Plans -->
+        <section class="text-center">
+            <h2 data-en="Future Plans" data-es="Planes Futuros" class="text-4xl font-bold text-secondary mb-8">Future Plans</h2>
+            <p class="text-xl text-light max-w-3xl mx-auto" data-en="Pugo32 is under active development. Future features include 3D graphics support, additional audio synthesis, expanded physics capabilities, and a full game development SDK with examples and documentation." data-es="Pugo32 está en desarrollo activo. Las características futuras incluyen soporte de gráficos 3D, síntesis de audio adicional, capacidades de física expandidas y un SDK completo de desarrollo de juegos con ejemplos y documentación.">Pugo32 is under active development. Future features include 3D graphics support, additional audio synthesis, expanded physics capabilities, and a full game development SDK with examples and documentation.</p>
+        </section>
+    </main>
+
+    <footer class="bg-dark border-t border-primary/30 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center gap-4">
+                <p data-en="&copy; 2026 GettoDev. All rights reserved." data-es="&copy; 2026 GettoDev. Todos los derechos reservados." class="text-light">&copy; 2026 GettoDev. All rights reserved.</p>
+                <p data-en="Powered by GettoDev since 1998" data-es="Impulsado por GettoDev desde 1998" class="text-light">Powered by GettoDev since 1998</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Language switching script -->
+    <script type="text/javascript" src="js/language-switcher.js"></script>
+
+    <!-- Mobile menu toggle -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            
+            if (mobileMenuBtn && mobileMenu) {
+                mobileMenuBtn.addEventListener('click', function() {
+                    mobileMenu.classList.toggle('hidden');
+                });
+            }
+        });
+    </script>
+
+</body>
+
+</html>
