@@ -266,6 +266,11 @@
             <image:title>Pugo32 Test</image:title>
             <image:caption>Test de Pugo32</image:caption>
         </image:image>
+        <image:image>
+            <image:loc>https://gettodev.github.io/assets/pugo32/palugos.png</image:loc>
+            <image:title>Pugo32 PalugOS</image:title>
+            <image:caption>PalugOS - Shell del sistema operativo de Pugo32</image:caption>
+        </image:image>
     </url>
 
     <!-- Guestbook Page -->
