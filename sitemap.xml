@@ -252,6 +252,16 @@
             <image:caption>Interfaz de usuario de Pugo32</image:caption>
         </image:image>
         <image:image>
+            <image:loc>https://gettodev.github.io/assets/pugo32/game.png</image:loc>
+            <image:title>Pugo32 Game</image:title>
+            <image:caption>Juego de Pugo32</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://gettodev.github.io/assets/pugo32/menu.png</image:loc>
+            <image:title>Pugo32 Menu</image:title>
+            <image:caption>Menú de Pugo32</image:caption>
+        </image:image>
+        <image:image>
             <image:loc>https://gettodev.github.io/assets/pugo32/shell.png</image:loc>
             <image:title>Pugo32 Shell</image:title>
             <image:caption>Shell de Pugo32</image:caption>
@@ -260,11 +270,6 @@
             <image:loc>https://gettodev.github.io/assets/pugo32/test.png</image:loc>
             <image:title>Pugo32 Test</image:title>
             <image:caption>Test de Pugo32</image:caption>
-        </image:image>
-        <image:image>
-            <image:loc>https://gettodev.github.io/assets/pugo32/palugos.png</image:loc>
-            <image:title>Pugo32 PalugOS</image:title>
-            <image:caption>PalugOS - Shell del sistema operativo de Pugo32</image:caption>
         </image:image>
     </url>
 
