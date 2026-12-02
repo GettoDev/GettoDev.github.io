@@ -128,6 +128,7 @@ window.GAMES_DATA = [
     "id": "brumbrumcarrera",
     "title": "Brum Brum Carrera",
     "category": "in-development",
+    "status": "alpha",
     "thumbnail": "assets/thumbs/brumbrumcarrera.png",
     "iframe": "games/brumbrumcarrera/index.html",
     "descEn": "Fast arcade retro racing action. Speed through challenging circuits in Brum Brum Carrera!",

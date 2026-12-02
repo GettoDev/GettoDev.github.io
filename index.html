@@ -346,8 +346,8 @@
                 var border = wip ? 'border-accent/30' : 'border-primary/30';
                 var shadow = wip ? 'hover:shadow-magenta/50' : 'hover:shadow-accent/50';
                 var gradient = wip ? 'from-magenta to-accent' : 'from-accent to-magenta';
-                var btnText = wip ? 'Play Beta' : 'Play Now';
-                var btnEs = wip ? 'Jugar beta' : 'Jugar ahora';
+                var btnText = wip ? (g.status === 'alpha' ? 'Play Alpha' : 'Play Beta') : 'Play Now';
+                var btnEs = wip ? (g.status === 'alpha' ? 'Jugar alpha' : 'Jugar beta') : 'Jugar ahora';
                 var hoverFx = disabled ? '' : 'hover:scale-105';
                 var imgFx = disabled ? 'grayscale opacity-50' : 'group-hover:scale-110 transition-transform duration-500';
                 var btn = disabled
