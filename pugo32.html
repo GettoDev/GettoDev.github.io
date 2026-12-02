@@ -470,22 +470,6 @@
             if (e.key === 'ArrowLeft') prevSlide();
             if (e.key === 'ArrowRight') nextSlide();
         });
-
-        // Auto-play carousel (optional, every 5 seconds)
-        let autoplayInterval;
-        function startAutoplay() {
-            autoplayInterval = setInterval(nextSlide, 5000);
-        }
-        function stopAutoplay() {
-            clearInterval(autoplayInterval);
-        }
-        
-        // Start autoplay on load
-        startAutoplay();
-        
-        // Pause on hover
-        document.querySelector('.overflow-hidden').addEventListener('mouseenter', stopAutoplay);
-        document.querySelector('.overflow-hidden').addEventListener('mouseleave', startAutoplay);
     </script>
 
 </body>
