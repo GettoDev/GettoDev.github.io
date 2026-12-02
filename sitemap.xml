@@ -247,11 +247,6 @@
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
         <image:image>
-            <image:loc>https://gettodev.github.io/assets/pugo32/bios-screen.png</image:loc>
-            <image:title>Pugo32 BIOS Screen</image:title>
-            <image:caption>Pugo32 BIOS v1.0 - Pantalla de arranque de la consola virtual</image:caption>
-        </image:image>
-        <image:image>
             <image:loc>https://gettodev.github.io/assets/pugo32/acerca.png</image:loc>
             <image:title>Pugo32 Interface</image:title>
             <image:caption>Interfaz de usuario de Pugo32</image:caption>
