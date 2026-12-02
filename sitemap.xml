@@ -243,13 +243,28 @@
     <!-- Pugo32 Virtual Console -->
     <url>
         <loc>https://gettodev.github.io/pugo32.html</loc>
-        <lastmod>2026-12-01</lastmod>
+        <lastmod>2026-12-02</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
         <image:image>
             <image:loc>https://gettodev.github.io/assets/pugo32/bios-screen.png</image:loc>
             <image:title>Pugo32 BIOS Screen</image:title>
             <image:caption>Pugo32 BIOS v1.0 - Pantalla de arranque de la consola virtual</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://gettodev.github.io/assets/pugo32/acerca.png</image:loc>
+            <image:title>Pugo32 Interface</image:title>
+            <image:caption>Interfaz de usuario de Pugo32</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://gettodev.github.io/assets/pugo32/shell.png</image:loc>
+            <image:title>Pugo32 Shell</image:title>
+            <image:caption>Shell de Pugo32</image:caption>
+        </image:image>
+        <image:image>
+            <image:loc>https://gettodev.github.io/assets/pugo32/test.png</image:loc>
+            <image:title>Pugo32 Test</image:title>
+            <image:caption>Test de Pugo32</image:caption>
         </image:image>
     </url>
 
