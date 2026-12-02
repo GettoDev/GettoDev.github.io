@@ -6,13 +6,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title data-en="Pugo32 - Virtual Console | GettoDev" data-es="Pugo32 - Consola Virtual | GettoDev">Pugo32 - Virtual Console</title>
     <meta name="description"
-        data-en="Pugo32 is a 2D virtual console written in Rust. RISC-V 32-bit CPU, EferveGPU 2D graphics, PSound audio system with 32 voices and 8 FM channels, BPU physics unit, DMA, and full determinism."
-        data-es="Pugo32 es una consola virtual 2D escrita en Rust. CPU RISC-V 32-bit, gráficos 2D EferveGPU, sistema de audio PSound con 32 voces y 8 canales FM, unidad de física BPU, DMA y determinismo total."
-        content="Pugo32 is a 2D virtual console written in Rust. RISC-V 32-bit CPU, EferveGPU 2D graphics, PSound audio system with 32 voices and 8 FM channels, BPU physics unit, DMA, and full determinism.">
+        data-en="Pugo32 is a 2D virtual console written in Rust. RISC-V 32-bit CPU, EferveGPU 2D graphics, PSound audio system with 32 voices and 8 FM channels, BPU physics unit, DMA, Lua scripting, and full determinism."
+        data-es="Pugo32 es una consola virtual 2D escrita en Rust. CPU RISC-V 32-bit, gráficos 2D EferveGPU, sistema de audio PSound con 32 voces y 8 canales FM, unidad de física BPU, DMA, scripting Lua y determinismo total."
+        content="Pugo32 is a 2D virtual console written in Rust. RISC-V 32-bit CPU, EferveGPU 2D graphics, PSound audio system with 32 voices and 8 FM channels, BPU physics unit, DMA, Lua scripting, and full determinism.">
     <meta name="keywords"
-        data-en="pugo32, virtual console, rust, risc-v, emulator, retro console, 2d console, game development"
-        data-es="pugo32, consola virtual, rust, risc-v, emulador, consola retro, consola 2d, desarrollo de juegos"
-        content="pugo32, virtual console, rust, risc-v, emulator, retro console, 2d console, game development">
+        data-en="pugo32, virtual console, rust, risc-v, emulator, retro console, 2d console, game development, lua, palagos"
+        data-es="pugo32, consola virtual, rust, risc-v, emulador, consola retro, consola 2d, desarrollo de juegos, lua, palagos"
+        content="pugo32, virtual console, rust, risc-v, emulator, retro console, 2d console, game development, lua, palagos">
     <meta name="author" content="GettoDev">
     <meta name="robots" content="index, follow">
     <link rel="canonical" href="https://gettodev.github.io/pugo32.html">
@@ -22,20 +22,20 @@
     <meta property="og:url" content="https://gettodev.github.io/pugo32.html">
     <meta property="og:title" data-en="Pugo32 - Virtual Console | GettoDev" data-es="Pugo32 - Consola Virtual | GettoDev" content="Pugo32 - Virtual Console | GettoDev">
     <meta property="og:description"
-        data-en="A 2D virtual console written in Rust with RISC-V CPU, EferveGPU graphics, PSound audio, and BPU physics"
-        data-es="Una consola virtual 2D escrita en Rust con CPU RISC-V, gráficos EferveGPU, audio PSound y física BPU"
-        content="A 2D virtual console written in Rust with RISC-V CPU, EferveGPU graphics, PSound audio, and BPU physics">
-    <meta property="og:image" content="https://gettodev.github.io/assets/pugo32/pugo32-logo.png">
+        data-en="A 2D virtual console written in Rust with RISC-V CPU, EferveGPU graphics, PSound audio, BPU physics, Lua scripting, and full determinism"
+        data-es="Una consola virtual 2D escrita en Rust con CPU RISC-V, gráficos EferveGPU, audio PSound, física BPU, scripting Lua y determinismo total"
+        content="A 2D virtual console written in Rust with RISC-V CPU, EferveGPU graphics, PSound audio, BPU physics, Lua scripting, and full determinism">
+    <meta property="og:image" content="https://gettodev.github.io/assets/pugo32/bios-screen.png">
 
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://gettodev.github.io/pugo32.html">
     <meta property="twitter:title" data-en="Pugo32 - Virtual Console | GettoDev" data-es="Pugo32 - Consola Virtual | GettoDev" content="Pugo32 - Virtual Console | GettoDev">
     <meta property="twitter:description"
-        data-en="A 2D virtual console written in Rust with RISC-V CPU, EferveGPU graphics, PSound audio, and BPU physics"
-        data-es="Una consola virtual 2D escrita en Rust con CPU RISC-V, gráficos EferveGPU, audio PSound y física BPU"
-        content="A 2D virtual console written in Rust with RISC-V CPU, EferveGPU graphics, PSound audio, and BPU physics">
-    <meta property="twitter:image" content="https://gettodev.github.io/assets/pugo32/pugo32-logo.png">
+        data-en="A 2D virtual console written in Rust with RISC-V CPU, EferveGPU graphics, PSound audio, BPU physics, Lua scripting, and full determinism"
+        data-es="Una consola virtual 2D escrita en Rust con CPU RISC-V, gráficos EferveGPU, audio PSound, física BPU, scripting Lua y determinismo total"
+        content="A 2D virtual console written in Rust with RISC-V CPU, EferveGPU graphics, PSound audio, BPU physics, Lua scripting, and full determinism">
+    <meta property="twitter:image" content="https://gettodev.github.io/assets/pugo32/bios-screen.png">
 
     <!-- Favicon -->
     <link rel="icon" type="image/webp" href="assets/ui/favicon.webp">
@@ -49,10 +49,10 @@
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
         "name": "Pugo32",
-        "description": "2D virtual console written in Rust with RISC-V 32-bit CPU, EferveGPU graphics, PSound audio, BPU physics, and full determinism",
+        "description": "2D virtual console written in Rust with RISC-V 32-bit CPU, EferveGPU graphics, PSound audio, BPU physics, Lua scripting, and full determinism",
         "url": "https://gettodev.github.io/pugo32.html",
         "applicationCategory": "GameApplication",
-        "operatingSystem": "Windows, Linux, macOS",
+        "operatingSystem": "Windows, Linux, macOS, Web",
         "offers": {
             "@type": "Offer",
             "price": "0",
@@ -142,7 +142,7 @@
         <section class="text-center mb-20">
             <h1 data-en="Pugo32" data-es="Pugo32" class="text-6xl font-bold text-secondary mb-6 bg-gradient-to-r from-purple-500 via-pink-500 to-cyan-400 bg-clip-text text-transparent">Pugo32</h1>
             <p data-en="2D Virtual Console written in Rust" data-es="Consola Virtual 2D escrita en Rust" class="text-2xl text-light">2D Virtual Console written in Rust</p>
-            <p class="text-light mt-4 max-w-3xl mx-auto" data-en="A fully deterministic 2D virtual console with RISC-V CPU, custom GPU, advanced audio system, physics unit, and complete game development toolkit." data-es="Una consola virtual 2D totalmente determinista con CPU RISC-V, GPU personalizada, sistema de audio avanzado, unidad de física y kit completo de desarrollo de juegos.">A fully deterministic 2D virtual console with RISC-V CPU, custom GPU, advanced audio system, physics unit, and complete game development toolkit.</p>
+            <p class="text-light mt-4 max-w-3xl mx-auto" data-en="A fully deterministic 2D virtual console with RISC-V CPU, custom GPU, advanced audio system, physics unit, Lua scripting, and complete game development toolkit. Features PalugOS shell, SDK for Rust/C/Lua, and web-based emulator." data-es="Una consola virtual 2D totalmente determinista con CPU RISC-V, GPU personalizada, sistema de audio avanzado, unidad de física, scripting Lua y kit completo de desarrollo de juegos. Incluye shell PalugOS, SDK para Rust/C/Lua y emulador web.">A fully deterministic 2D virtual console with RISC-V CPU, custom GPU, advanced audio system, physics unit, Lua scripting, and complete game development toolkit. Features PalugOS shell, SDK for Rust/C/Lua, and web-based emulator.</p>
         </section>
 
         <!-- BIOS Screen -->
@@ -181,7 +181,7 @@
                 <div class="bg-primary/20 backdrop-blur-sm rounded-3xl p-8 border border-primary/30 hover:bg-primary/40 transition-all">
                     <h3 class="text-2xl font-bold text-secondary mb-4" data-en="CPU" data-es="CPU">CPU</h3>
                     <ul class="space-y-2 text-light">
-                        <li data-en="• RISC-V 32-bit (RV32IMACF)" data-es="• RISC-V 32-bit (RV32IMACF)">• RISC-V 32-bit (RV32IMACF)</li>
+                        <li data-en="• RISC-V RV32IMAFC + Zicsr + Zifencei" data-es="• RISC-V RV32IMAFC + Zicsr + Zifencei">• RISC-V RV32IMAFC + Zicsr + Zifencei</li>
                         <li data-en="• 133 MHz clock speed" data-es="• Velocidad de reloj 133 MHz">• 133 MHz clock speed</li>
                         <li data-en="• Floating point (F) extension" data-es="• Extensión de punto flotante (F)">• Floating point (F) extension</li>
                         <li data-en="• Atomics (A) extension" data-es="• Extensión de atómicos (A)">• Atomics (A) extension</li>
@@ -195,12 +195,13 @@
                     <h3 class="text-2xl font-bold text-secondary mb-4" data-en="EferveGPU" data-es="EferveGPU">EferveGPU</h3>
                     <ul class="space-y-2 text-light">
                         <li data-en="• 2D graphics processor" data-es="• Procesador gráfico 2D">• 2D graphics processor</li>
-                        <li data-en="• 320x240 resolution (60 Hz)" data-es="• Resolución 320x240 (60 Hz)">• 320x240 resolution (60 Hz)</li>
+                        <li data-en="• 480x270 resolution (60 Hz)" data-es="• Resolución 480x270 (60 Hz)">• 480x270 resolution (60 Hz)</li>
                         <li data-en="• Double buffering" data-es="• Doble buffering">• Double buffering</li>
                         <li data-en="• Hardware sprites (8bpp/4bpp)" data-es="• Sprites hardware (8bpp/4bpp)">• Hardware sprites (8bpp/4bpp)</li>
                         <li data-en="• Tile layers" data-es="• Capas de tiles">• Tile layers</li>
                         <li data-en="• BLIT operations with transparency" data-es="• Operaciones BLIT con transparencia">• BLIT operations with transparency</li>
                         <li data-en="• CLEAR, RECT, SPRITE commands" data-es="• Comandos CLEAR, RECT, SPRITE">• CLEAR, RECT, SPRITE commands</li>
+                        <li data-en="• TATE mode support" data-es="• Soporte modo TATE">• TATE mode support</li>
                     </ul>
                 </div>
 
@@ -210,7 +211,7 @@
                     <ul class="space-y-2 text-light">
                         <li data-en="• 32 voice channels" data-es="• 32 canales de voz">• 32 voice channels</li>
                         <li data-en="• PCM8/PCM16/ADPCM formats" data-es="• Formatos PCM8/PCM16/ADPCM">• PCM8/PCM16/ADPCM formats</li>
-                        <li data-en="• 8 FM synthesis channels" data-es="• 8 canales de síntesis FM">• 8 FM synthesis channels</li>
+                        <li data-en="• 8 FM synthesis channels (4 operators)" data-es="• 8 canales de síntesis FM (4 operadores)">• 8 FM synthesis channels (4 operators)</li>
                         <li data-en="• Stereo output" data-es="• Salida estéreo">• Stereo output</li>
                         <li data-en="• Echo effect" data-es="• Efecto de eco">• Echo effect</li>
                         <li data-en="• 48 kHz sample rate" data-es="• Frecuencia de muestreo 48 kHz">• 48 kHz sample rate</li>
@@ -228,7 +229,7 @@
                         <li data-en="• Circle collision detection" data-es="• Detección de colisiones circulares">• Circle collision detection</li>
                         <li data-en="• 64-target collision masks" data-es="• Máscaras de colisión de 64 objetivos">• 64-target collision masks</li>
                         <li data-en="• Up to 8,192 entities" data-es="• Hasta 8,192 entidades">• Up to 8,192 entities</li>
-                        <li data-en="• Deterministic physics" data-es="• Física determinista">• Deterministic physics</li>
+                        <li data-en="• Deterministic physics (33.25 MHz)" data-es="• Física determinista (33.25 MHz)">• Deterministic physics (33.25 MHz)</li>
                     </ul>
                 </div>
 
@@ -242,7 +243,7 @@
                         <li data-en="• Sound RAM access" data-es="• Acceso a Sound RAM">• Sound RAM access</li>
                         <li data-en="• 512-byte block publishing" data-es="• Publicación de bloques de 512 bytes">• 512-byte block publishing</li>
                         <li data-en="• Snapshot for overlapping transfers" data-es="• Snapshot para transferencias solapadas">• Snapshot for overlapping transfers</li>
-                        <li data-en="• Priority arbitration" data-es="• Arbitraje de prioridad">• Priority arbitration</li>
+                        <li data-en="• Priority arbitration (channel 0 = audio)" data-es="• Arbitraje de prioridad (canal 0 = audio)">• Priority arbitration (channel 0 = audio)</li>
                     </ul>
                 </div>
 
@@ -255,35 +256,45 @@
                         <li data-en="• 8 MB Sound RAM" data-es="• 8 MB Sound RAM">• 8 MB Sound RAM</li>
                         <li data-en="• 128 MB Cartridge (read-only)" data-es="• 128 MB Cartucho (solo lectura)">• 128 MB Cartridge (read-only)</li>
                         <li data-en="• 32 KB SRAM" data-es="• 32 KB SRAM">• 32 KB SRAM</li>
-                        <li data-en="• 32 MiB Memory Card" data-es="• 32 MiB Memory Card">• 32 MiB Memory Card</li>
+                        <li data-en="• 32 MiB Memory Card (2 slots)" data-es="• 32 MiB Memory Card (2 ranuras)">• 32 MiB Memory Card (2 slots)</li>
                     </ul>
                 </div>
             </div>
         </section>
 
-        <!-- Features -->
+        <!-- Key Features -->
         <section class="mb-20">
             <h2 data-en="Key Features" data-es="Características Principales" class="text-4xl font-bold text-secondary mb-12 text-center">Key Features</h2>
             
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
                 <div class="bg-primary/20 backdrop-blur-sm rounded-3xl p-8 border border-primary/30">
                     <h3 class="text-2xl font-bold text-secondary mb-4" data-en="Full Determinism" data-es="Determinismo Total">Full Determinism</h3>
-                    <p class="text-light" data-en="Every aspect of Pugo32 is deterministic. Same input produces same output, enabling perfect savestates, replay systems, and reproducible gameplay." data-es="Cada aspecto de Pugo32 es determinista. La misma entrada produce la misma salida, permitiendo savestates perfectos, sistemas de replay y gameplay reproducible.">Every aspect of Pugo32 is deterministic. Same input produces same output, enabling perfect savestates, replay systems, and reproducible gameplay.</p>
+                    <p class="text-light" data-en="Every aspect of Pugo32 is deterministic. Same input produces same output, enabling perfect savestates, replay systems, and reproducible gameplay. Bit-for-bit identical across x86_64, ARM64, and WebAssembly." data-es="Cada aspecto de Pugo32 es determinista. La misma entrada produce la misma salida, permitiendo savestates perfectos, sistemas de replay y gameplay reproducible. Bit a bit idéntico entre x86_64, ARM64 y WebAssembly.">Every aspect of Pugo32 is deterministic. Same input produces same output, enabling perfect savestates, replay systems, and reproducible gameplay. Bit-for-bit identical across x86_64, ARM64, and WebAssembly.</p>
                 </div>
 
                 <div class="bg-primary/20 backdrop-blur-sm rounded-3xl p-8 border border-primary/30">
                     <h3 class="text-2xl font-bold text-secondary mb-4" data-en="Savestates" data-es="Savestates">Savestates</h3>
-                    <p class="text-light" data-en="Complete machine state serialization. Save and load the entire console state including CPU, memory, GPU, audio, DMA, BPU, and scheduler." data-es="Serialización completa del estado de la máquina. Guarda y carga el estado completo de la consola incluyendo CPU, memoria, GPU, audio, DMA, BPU y scheduler.">Complete machine state serialization. Save and load the entire console state including CPU, memory, GPU, audio, DMA, BPU, and scheduler.</p>
+                    <p class="text-light" data-en="Complete machine state serialization with LZ compression. Save and load the entire console state including CPU, memory, GPU, audio, DMA, BPU, and scheduler. ~50 MiB → ~1-2 MiB compressed." data-es="Serialización completa del estado de la máquina con compresión LZ. Guarda y carga el estado completo de la consola incluyendo CPU, memoria, GPU, audio, DMA, BPU y scheduler. ~50 MiB → ~1-2 MiB comprimido.">Complete machine state serialization with LZ compression. Save and load the entire console state including CPU, memory, GPU, audio, DMA, BPU, and scheduler. ~50 MiB → ~1-2 MiB compressed.</p>
                 </div>
 
                 <div class="bg-primary/20 backdrop-blur-sm rounded-3xl p-8 border border-primary/30">
                     <h3 class="text-2xl font-bold text-secondary mb-4" data-en=".p32 Cartridge Format" data-es="Formato de Cartucho .p32">.p32 Cartridge Format</h3>
-                    <p class="text-light" data-en="Custom cartridge format with header, segments, resources, and CRC32 checksums. Supports code, data, and assets in a single file." data-es="Formato de cartucho personalizado con cabecera, segmentos, recursos y checksums CRC32. Soporta código, datos y assets en un solo archivo.">Custom cartridge format with header, segments, resources, and CRC32 checksums. Supports code, data, and assets in a single file.</p>
+                    <p class="text-light" data-en="Custom cartridge format with header, segments, resources, and CRC32 checksums. Supports code, data, and assets in a single file. Compatible with Rust, C, and Lua games." data-es="Formato de cartucho personalizado con cabecera, segmentos, recursos y checksums CRC32. Soporta código, datos y assets en un solo archivo. Compatible con juegos en Rust, C y Lua.">Custom cartridge format with header, segments, resources, and CRC32 checksums. Supports code, data, and assets in a single file. Compatible with Rust, C, and Lua games.</p>
                 </div>
 
                 <div class="bg-primary/20 backdrop-blur-sm rounded-3xl p-8 border border-primary/30">
-                    <h3 class="text-2xl font-bold text-secondary mb-4" data-en="RISC-V Ecosystem" data-es="Ecosistema RISC-V">RISC-V Ecosystem</h3>
-                    <p class="text-light" data-en="Built on the open RISC-V architecture. Games are written in Rust and compiled to riscv32imac-unknown-none-elf, leveraging the entire Rust ecosystem." data-es="Construido sobre la arquitectura abierta RISC-V. Los juegos se escriben en Rust y se compilan a riscv32imac-unknown-none-elf, aprovechando todo el ecosistema de Rust.">Built on the open RISC-V architecture. Games are written in Rust and compiled to riscv32imac-unknown-none-elf, leveraging the entire Rust ecosystem.</p>
+                    <h3 class="text-2xl font-bold text-secondary mb-4" data-en="Lua Scripting" data-es="Scripting Lua">Lua Scripting</h3>
+                    <p class="text-light" data-en="Lua 5.4.9 runs as a RISC-V guest with freestanding runtime. Games can be written in Lua with a restricted API for graphics, audio, input, and system functions." data-es="Lua 5.4.9 se ejecuta como invitado RISC-V con runtime freestanding. Los juegos pueden escribirse en Lua con una API restringida para gráficos, audio, entrada y funciones del sistema.">Lua 5.4.9 runs as a RISC-V guest with freestanding runtime. Games can be written in Lua with a restricted API for graphics, audio, input, and system functions.</p>
+                </div>
+
+                <div class="bg-primary/20 backdrop-blur-sm rounded-3xl p-8 border border-primary/30">
+                    <h3 class="text-2xl font-bold text-secondary mb-4" data-en="PalugOS Shell" data-es="Shell PalugOS">PalugOS Shell</h3>
+                    <p class="text-light" data-en="Retro terminal-style OS shell with boot sequence, menu system, cartridge launcher, Memory Card management, hardware tests, and command shell." data-es="Shell de OS con estilo de terminal retro, secuencia de arranque, sistema de menú, launcher de cartuchos, gestión de Memory Card, tests de hardware y shell de comandos.">Retro terminal-style OS shell with boot sequence, menu system, cartridge launcher, Memory Card management, hardware tests, and command shell.</p>
+                </div>
+
+                <div class="bg-primary/20 backdrop-blur-sm rounded-3xl p-8 border border-primary/30">
+                    <h3 class="text-2xl font-bold text-secondary mb-4" data-en="Replay System" data-es="Sistema de Replay">Replay System</h3>
+                    <p class="text-light" data-en="Versioned .pgr v2 format with cart_hash, checkpoints with state_fingerprint_v1, and input events. Record and replay gameplay with bit-for-bit verification." data-es="Formato .pgr v2 versionado con cart_hash, checkpoints con state_fingerprint_v1 y eventos de entrada. Graba y reproduce gameplay con verificación bit a bit.">Versioned .pgr v2 format with cart_hash, checkpoints with state_fingerprint_v1, and input events. Record and replay gameplay with bit-for-bit verification.</p>
                 </div>
             </div>
         </section>
@@ -298,8 +309,8 @@
                         <h3 class="text-xl font-bold text-secondary mb-4" data-en="Core Crates" data-es="Crates Principales">Core Crates</h3>
                         <ul class="space-y-2 text-light">
                             <li data-en="• <strong>pugo32-core</strong>: CPU, memory, devices, scheduler" data-es="• <strong>pugo32-core</strong>: CPU, memoria, dispositivos, scheduler">• <strong>pugo32-core</strong>: CPU, memory, devices, scheduler</li>
-                            <li data-en="• <strong>pugo32-emu</strong>: Window, input, audio, menu" data-es="• <strong>pugo32-emu</strong>: Ventana, entrada, audio, menú">• <strong>pugo32-emu</strong>: Window, input, audio, menu</li>
-                            <li data-en="• <strong>pugo32-sdk</strong>: Game development API" data-es="• <strong>pugo32-sdk</strong>: API de desarrollo de juegos">• <strong>pugo32-sdk</strong>: Game development API</li>
+                            <li data-en="• <strong>pugo32-emu</strong>: Window, input, audio, menu, PalugOS" data-es="• <strong>pugo32-emu</strong>: Ventana, entrada, audio, menú, PalugOS">• <strong>pugo32-emu</strong>: Window, input, audio, menu, PalugOS</li>
+                            <li data-en="• <strong>pugo32-sdk</strong>: Game development API (Rust/C)" data-es="• <strong>pugo32-sdk</strong>: API de desarrollo de juegos (Rust/C)">• <strong>pugo32-sdk</strong>: Game development API (Rust/C)</li>
                             <li data-en="• <strong>pugo32-tools</strong>: Compilation and packaging" data-es="• <strong>pugo32-tools</strong>: Compilación y empaquetado">• <strong>pugo32-tools</strong>: Compilation and packaging</li>
                         </ul>
                     </div>
@@ -311,6 +322,8 @@
                             <li data-en="• pixels (rendering)" data-es="• pixels (renderizado)">• pixels (rendering)</li>
                             <li data-en="• cpal (audio)" data-es="• cpal (audio)">• cpal (audio)</li>
                             <li data-en="• RISC-V toolchain (xPack)" data-es="• Toolchain RISC-V (xPack)">• RISC-V toolchain (xPack)</li>
+                            <li data-en="• Lua 5.4.9 (freestanding)" data-es="• Lua 5.4.9 (freestanding)">• Lua 5.4.9 (freestanding)</li>
+                            <li data-en="• WebAssembly (web frontend)" data-es="• WebAssembly (frontend web)">• WebAssembly (web frontend)</li>
                         </ul>
                     </div>
                 </div>
@@ -322,7 +335,7 @@
             <h2 data-en="Development Status" data-es="Estado de Desarrollo" class="text-4xl font-bold text-secondary mb-12 text-center">Development Status</h2>
             
             <div class="bg-primary/20 backdrop-blur-sm rounded-3xl p-8 border border-primary/30">
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-8 text-center">
                     <div>
                         <div class="text-5xl font-bold text-accent mb-2">88/88</div>
                         <p class="text-light" data-en="RISC-V tests passed" data-es="Tests RISC-V pasados">RISC-V tests passed</p>
@@ -332,8 +345,12 @@
                         <p class="text-light" data-en="Deterministic execution" data-es="Ejecución determinista">Deterministic execution</p>
                     </div>
                     <div>
-                        <div class="text-5xl font-bold text-accent mb-2">6/6</div>
-                        <p class="text-light" data-en="Major systems implemented" data-es="Sistemas principales implementados">Major systems implemented</p>
+                        <div class="text-5xl font-bold text-accent mb-2">11/11</div>
+                        <p class="text-light" data-en="Lua tests passed" data-es="Tests Lua pasados">Lua tests passed</p>
+                    </div>
+                    <div>
+                        <div class="text-5xl font-bold text-accent mb-2">4/4</div>
+                        <p class="text-light" data-en="Reference games (Rust/C)" data-es="Juegos de referencia (Rust/C)">Reference games (Rust/C)</p>
                     </div>
                 </div>
             </div>
@@ -342,7 +359,7 @@
         <!-- Future Plans -->
         <section class="text-center">
             <h2 data-en="Future Plans" data-es="Planes Futuros" class="text-4xl font-bold text-secondary mb-8">Future Plans</h2>
-            <p class="text-xl text-light max-w-3xl mx-auto" data-en="Pugo32 is under active development. Future features include 3D graphics support, additional audio synthesis, expanded physics capabilities, and a full game development SDK with examples and documentation." data-es="Pugo32 está en desarrollo activo. Las características futuras incluyen soporte de gráficos 3D, síntesis de audio adicional, capacidades de física expandidas y un SDK completo de desarrollo de juegos con ejemplos y documentación.">Pugo32 is under active development. Future features include 3D graphics support, additional audio synthesis, expanded physics capabilities, and a full game development SDK with examples and documentation.</p>
+            <p class="text-xl text-light max-w-3xl mx-auto" data-en="Pugo32 is under active development. Current focus: complete Web matrix testing, Android port evaluation, and Pugo Studio - a full game development editor with egui/eframe framework. Future features include 3D graphics support, expanded physics capabilities, and additional SDK tools." data-es="Pugo32 está en desarrollo activo. Enfoque actual: completar la matriz de pruebas Web, evaluación del port a Android y Pugo Studio - un editor completo de desarrollo de juegos con framework egui/eframe. Características futuras incluyen soporte de gráficos 3D, capacidades de física expandidas y herramientas SDK adicionales.">Pugo32 is under active development. Current focus: complete Web matrix testing, Android port evaluation, and Pugo Studio - a full game development editor with egui/eframe framework. Future features include 3D graphics support, expanded physics capabilities, and additional SDK tools.</p>
         </section>
     </main>
 
