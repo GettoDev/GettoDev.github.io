@@ -12,6 +12,12 @@ Allow: /banners/
 Allow: /ui/
 Allow: /badges/
 
+# Disallow binary/game asset directories (not indexable content,
+# saves crawl budget on ~600MB of WASM/ROM files)
+Disallow: /games/
+Disallow: /roms/
+Disallow: /not_found.html
+
 # Disallow private directories
 Disallow: /_private/
 Disallow: /*.tmp$

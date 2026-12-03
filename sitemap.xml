@@ -5,7 +5,6 @@
     <!-- Homepage -->
     <url>
         <loc>https://gettodev.github.io/</loc>
-        <lastmod>2026-10-10</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
         <image:image>
@@ -18,7 +17,6 @@
     <!-- About Us Page -->
     <url>
         <loc>https://gettodev.github.io/about-us.html</loc>
-        <lastmod>2026-10-10</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
         <image:image>
@@ -36,7 +34,6 @@
     <!-- Maidhen Game Page -->
     <url>
         <loc>https://gettodev.github.io/maidhen.html</loc>
-        <lastmod>2026-10-10</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
         <image:image>
@@ -69,7 +66,6 @@
     <!-- Pies Frescos Game Page -->
     <url>
         <loc>https://gettodev.github.io/pies-frescos.html</loc>
-        <lastmod>2026-10-10</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.9</priority>
         <image:image>
@@ -97,7 +93,6 @@
     <!-- RetroReviews Page -->
     <url>
         <loc>https://gettodev.github.io/retro-reviews.html</loc>
-        <lastmod>2026-10-10</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.7</priority>
     </url>
@@ -105,7 +100,6 @@
     <!-- Go Mafalda Game Page -->
     <url>
         <loc>https://gettodev.github.io/gomafalda.html</loc>
-        <lastmod>2026-10-10</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
         <image:image>
@@ -118,7 +112,6 @@
     <!-- Bubbla Boing Game Page -->
     <url>
         <loc>https://gettodev.github.io/bubblaboing.html</loc>
-        <lastmod>2026-10-10</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
         <image:image>
@@ -131,7 +124,6 @@
     <!-- Neon Directive Game Page -->
     <url>
         <loc>https://gettodev.github.io/neondirective.html</loc>
-        <lastmod>2026-10-10</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
         <image:image>
@@ -144,7 +136,6 @@
     <!-- NullPointer.Type Game Page -->
     <url>
         <loc>https://gettodev.github.io/nullpointer.html</loc>
-        <lastmod>2026-10-10</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
         <image:image>
@@ -157,7 +148,6 @@
     <!-- Run Snowball Run Game Page -->
     <url>
         <loc>https://gettodev.github.io/runsnowballrun.html</loc>
-        <lastmod>2026-10-10</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
         <image:image>
@@ -170,7 +160,6 @@
     <!-- Sonic Speed Run Game Page -->
     <url>
         <loc>https://gettodev.github.io/sonicspeed.html</loc>
-        <lastmod>2026-10-10</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
         <image:image>
@@ -183,7 +172,6 @@
     <!-- Mario Run Game Page -->
     <url>
         <loc>https://gettodev.github.io/mariorun.html</loc>
-        <lastmod>2026-10-10</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
         <image:image>
@@ -196,7 +184,6 @@
     <!-- Memory Match Game Page -->
     <url>
         <loc>https://gettodev.github.io/memory.html</loc>
-        <lastmod>2026-10-10</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
         <image:image>
@@ -209,7 +196,6 @@
     <!-- Brum Brum Carrera Game Page -->
     <url>
         <loc>https://gettodev.github.io/brumbrumcarrera.html</loc>
-        <lastmod>2026-10-10</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
         <image:image>
@@ -222,7 +208,6 @@
     <!-- Super Robot X Game Page -->
     <url>
         <loc>https://gettodev.github.io/superrobotx.html</loc>
-        <lastmod>2026-10-10</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
         <image:image>
@@ -235,7 +220,6 @@
     <!-- UT99 MOD Page -->
     <url>
         <loc>https://gettodev.github.io/ut99.html</loc>
-        <lastmod>2026-10-10</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.6</priority>
     </url>
@@ -243,7 +227,6 @@
     <!-- Pugo32 Virtual Console -->
     <url>
         <loc>https://gettodev.github.io/pugo32.html</loc>
-        <lastmod>2026-12-02</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
         <image:image>
@@ -276,7 +259,6 @@
     <!-- Guestbook Page -->
     <url>
         <loc>https://gettodev.github.io/guestbook.html</loc>
-        <lastmod>2026-10-10</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.6</priority>
     </url>
@@ -284,17 +266,8 @@
     <!-- Contact Page -->
     <url>
         <loc>https://gettodev.github.io/contact.html</loc>
-        <lastmod>2026-10-10</lastmod>
         <changefreq>yearly</changefreq>
         <priority>0.6</priority>
-    </url>
-    
-    <!-- Not Found Page -->
-    <url>
-        <loc>https://gettodev.github.io/not_found.html</loc>
-        <lastmod>2026-10-10</lastmod>
-        <changefreq>yearly</changefreq>
-        <priority>0.1</priority>
     </url>
     
 </urlset>

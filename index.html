@@ -19,7 +19,7 @@
 
     <!-- Hreflang tags for internationalization -->
     <link rel="alternate" hreflang="en" href="https://gettodev.github.io/">
-    <link rel="alternate" hreflang="es" href="https://gettodev.github.io/">
+    <link rel="alternate" hreflang="es" href="https://gettodev.github.io/?lang=es">
     <link rel="alternate" hreflang="x-default" href="https://gettodev.github.io/">
 
     <!-- Open Graph / Facebook -->
@@ -64,6 +64,138 @@
             "name": "Getto",
             "jobTitle": "Lead Developer & Game Designer"
         }
+    }
+    </script>
+    <!-- VideoGame catalog Schema.org -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": "GettoDev Games",
+        "description": "Catalog of retro arcade and indie games by GettoDev",
+        "url": "https://gettodev.github.io/",
+        "itemListElement": [
+        {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+                "@type": "VideoGame",
+                "name": "Bubbla Boing",
+                "url": "https://gettodev.github.io/bubblaboing.html",
+                "image": "https://gettodev.github.io/assets/thumbs/bubblaboing.png"
+            }
+        },
+        {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+                "@type": "VideoGame",
+                "name": "Go Mafalda",
+                "url": "https://gettodev.github.io/gomafalda.html",
+                "image": "https://gettodev.github.io/assets/thumbs/gomafalda.png"
+            }
+        },
+        {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+                "@type": "VideoGame",
+                "name": "Neon Directive",
+                "url": "https://gettodev.github.io/neondirective.html",
+                "image": "https://gettodev.github.io/assets/thumbs/neondirective.png"
+            }
+        },
+        {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+                "@type": "VideoGame",
+                "name": "NullPointer.Type",
+                "url": "https://gettodev.github.io/nullpointer.html",
+                "image": "https://gettodev.github.io/assets/thumbs/nullpointer.png"
+            }
+        },
+        {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+                "@type": "VideoGame",
+                "name": "Run Snowball Run",
+                "url": "https://gettodev.github.io/runsnowballrun.html",
+                "image": "https://gettodev.github.io/assets/thumbs/runsnowballrun.png"
+            }
+        },
+        {
+            "@type": "ListItem",
+            "position": 6,
+            "item": {
+                "@type": "VideoGame",
+                "name": "Sonic Speed Run",
+                "url": "https://gettodev.github.io/sonicspeed.html",
+                "image": "https://gettodev.github.io/assets/thumbs/sonicspeed.png"
+            }
+        },
+        {
+            "@type": "ListItem",
+            "position": 7,
+            "item": {
+                "@type": "VideoGame",
+                "name": "Run Mario Run",
+                "url": "https://gettodev.github.io/mariorun.html",
+                "image": "https://gettodev.github.io/assets/thumbs/mariorun.png"
+            }
+        },
+        {
+            "@type": "ListItem",
+            "position": 8,
+            "item": {
+                "@type": "VideoGame",
+                "name": "Dandys World Memory",
+                "url": "https://gettodev.github.io/memory.html",
+                "image": "https://gettodev.github.io/assets/thumbs/memory.png"
+            }
+        },
+        {
+            "@type": "ListItem",
+            "position": 9,
+            "item": {
+                "@type": "VideoGame",
+                "name": "Brum Brum Carrera",
+                "url": "https://gettodev.github.io/brumbrumcarrera.html",
+                "image": "https://gettodev.github.io/assets/thumbs/brumbrumcarrera.png"
+            }
+        },
+        {
+            "@type": "ListItem",
+            "position": 10,
+            "item": {
+                "@type": "VideoGame",
+                "name": "Super Robot X",
+                "url": "https://gettodev.github.io/superrobotx.html",
+                "image": "https://gettodev.github.io/assets/thumbs/superrobotx.png"
+            }
+        },
+        {
+            "@type": "ListItem",
+            "position": 11,
+            "item": {
+                "@type": "VideoGame",
+                "name": "Maidhen",
+                "url": "https://gettodev.github.io/maidhen.html",
+                "image": "https://gettodev.github.io/assets/games/maidhen-spacecraft.webp"
+            }
+        },
+        {
+            "@type": "ListItem",
+            "position": 12,
+            "item": {
+                "@type": "VideoGame",
+                "name": "Pies Frescos",
+                "url": "https://gettodev.github.io/pies-frescos.html",
+                "image": "https://gettodev.github.io/assets/games/piesfrescos-hero.webp"
+            }
+        }
+        ]
     }
     </script>
 </head>
@@ -272,8 +404,8 @@
                 <div>
                     <h3 data-en="Games" data-es="Juegos" class="text-xl font-bold text-secondary mb-4">Games</h3>
                     <ul class="space-y-2">
-                        <li><a href="#" onclick="openGamePopup('maidhen')" class="text-light hover:text-accent transition-colors">Maidhen</a></li>
-                        <li><a href="#" onclick="openGamePopup('pies-frescos')" class="text-light hover:text-accent transition-colors">Pies Frescos</a></li>
+                        <li><a href="maidhen.html" class="text-light hover:text-accent transition-colors">Maidhen</a></li>
+                        <li><a href="pies-frescos.html" class="text-light hover:text-accent transition-colors">Pies Frescos</a></li>
                         <li><a href="emulators/vircon32web/Vircon32Web.html" class="text-light hover:text-accent transition-colors">VirCon32 Emulator</a></li>
                     </ul>
                 </div>
@@ -293,19 +425,19 @@
                     <p data-en="Powered by GettoDev since 1998" data-es="Impulsado por GettoDev desde 1998" class="text-light">Powered by GettoDev since 1998</p>
                 </div>
                 <div class="flex flex-wrap justify-center gap-4 mt-6">
-                    <img src="assets/badges/a18.gif" alt="badge" class="h-12 object-contain opacity-70 hover:opacity-100 transition-opacity">
-                    <img src="assets/badges/b38.gif" alt="badge" class="h-12 object-contain opacity-70 hover:opacity-100 transition-opacity">
-                    <img src="assets/badges/c6.gif" alt="badge" class="h-12 object-contain opacity-70 hover:opacity-100 transition-opacity">
-                    <img src="assets/badges/c8.gif" alt="badge" class="h-12 object-contain opacity-70 hover:opacity-100 transition-opacity">
-                    <img src="assets/badges/c11.gif" alt="badge" class="h-12 object-contain opacity-70 hover:opacity-100 transition-opacity">
-                    <img src="assets/badges/d11.gif" alt="badge" class="h-12 object-contain opacity-70 hover:opacity-100 transition-opacity">
-                    <img src="assets/badges/d33.gif" alt="badge" class="h-12 object-contain opacity-70 hover:opacity-100 transition-opacity">
-                    <img src="assets/badges/d34.gif" alt="badge" class="h-12 object-contain opacity-70 hover:opacity-100 transition-opacity">
-                    <img src="assets/badges/d57.gif" alt="badge" class="h-12 object-contain opacity-70 hover:opacity-100 transition-opacity">
-                    <img src="assets/badges/d64.gif" alt="badge" class="h-12 object-contain opacity-70 hover:opacity-100 transition-opacity">
-                    <img src="assets/badges/b56.png" alt="badge" class="h-12 object-contain opacity-70 hover:opacity-100 transition-opacity">
-                    <img src="assets/badges/d17.png" alt="badge" class="h-12 object-contain opacity-70 hover:opacity-100 transition-opacity">
-                    <img src="assets/badges/d56.png" alt="badge" class="h-12 object-contain opacity-70 hover:opacity-100 transition-opacity">
+                    <img src="assets/badges/a18.gif" alt="" class="h-12 object-contain opacity-70 hover:opacity-100 transition-opacity">
+                    <img src="assets/badges/b38.gif" alt="" class="h-12 object-contain opacity-70 hover:opacity-100 transition-opacity">
+                    <img src="assets/badges/c6.gif" alt="" class="h-12 object-contain opacity-70 hover:opacity-100 transition-opacity">
+                    <img src="assets/badges/c8.gif" alt="" class="h-12 object-contain opacity-70 hover:opacity-100 transition-opacity">
+                    <img src="assets/badges/c11.gif" alt="" class="h-12 object-contain opacity-70 hover:opacity-100 transition-opacity">
+                    <img src="assets/badges/d11.gif" alt="" class="h-12 object-contain opacity-70 hover:opacity-100 transition-opacity">
+                    <img src="assets/badges/d33.gif" alt="" class="h-12 object-contain opacity-70 hover:opacity-100 transition-opacity">
+                    <img src="assets/badges/d34.gif" alt="" class="h-12 object-contain opacity-70 hover:opacity-100 transition-opacity">
+                    <img src="assets/badges/d57.gif" alt="" class="h-12 object-contain opacity-70 hover:opacity-100 transition-opacity">
+                    <img src="assets/badges/d64.gif" alt="" class="h-12 object-contain opacity-70 hover:opacity-100 transition-opacity">
+                    <img src="assets/badges/b56.png" alt="" class="h-12 object-contain opacity-70 hover:opacity-100 transition-opacity">
+                    <img src="assets/badges/d17.png" alt="" class="h-12 object-contain opacity-70 hover:opacity-100 transition-opacity">
+                    <img src="assets/badges/d56.png" alt="" class="h-12 object-contain opacity-70 hover:opacity-100 transition-opacity">
                 </div>
             </div>
         </div>
@@ -320,7 +452,7 @@
                 <button onclick="closeGamePopup()" class="text-4xl text-light hover:text-accent transition-colors">&times;</button>
             </div>
             <div class="flex-1 bg-black overflow-hidden">
-                <iframe id="gameFramePopup" src="" class="w-full h-full border-0"></iframe>
+                <iframe id="gameFramePopup" src="" title="Game" class="w-full h-full border-0"></iframe>
             </div>
             <div class="p-6 border-t border-primary/30 flex gap-4 justify-center">
                 <button onclick="toggleFullscreen()" data-en="Fullscreen" data-es="Pantalla Completa" class="bg-gradient-to-r from-accent to-magenta text-white px-8 py-3 rounded-xl font-semibold hover:shadow-lg hover:shadow-accent/50 transition-all">Fullscreen</button>
@@ -354,12 +486,12 @@
                     ? '<button disabled data-en="Unavailable" data-es="No disponible" class="w-full bg-gray-600 text-white py-3 rounded-xl font-semibold opacity-70 cursor-not-allowed">Unavailable</button>'
                     : '<button onclick="openGamePopup(\'' + esc(g.id) + '\')" data-en="' + btnText + '" data-es="' + btnEs + '" class="w-full bg-gradient-to-r ' + gradient + ' text-white py-3 rounded-xl font-semibold hover:shadow-lg ' + shadow + ' transition-all">' + btnText + '</button>';
                 return '<div class="group bg-primary/20 backdrop-blur-sm rounded-2xl overflow-hidden ' + hoverFx + ' ' + border + ' shadow-xl hover:shadow-2xl ' + shadow + '">' +
-                    '<div class="relative overflow-hidden">' +
+                    '<a href="' + esc(g.id) + '.html" class="block relative overflow-hidden">' +
                     '<img src="' + esc(g.thumbnail) + '" alt="' + esc(g.title) + '" loading="lazy" class="w-full h-56 object-contain bg-dark/50 p-4 ' + imgFx + '">' +
                     '<div class="absolute inset-0 bg-gradient-to-t from-dark/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>' + badge +
-                    '</div>' +
+                    '</a>' +
                     '<div class="p-6">' +
-                    '<h3 class="text-2xl font-bold text-secondary mb-2">' + esc(g.title) + '</h3>' +
+                    '<h3 class="text-2xl font-bold text-secondary mb-2"><a href="' + esc(g.id) + '.html" class="hover:text-accent transition-colors">' + esc(g.title) + '</a></h3>' +
                     '<p data-en="' + esc(g.descEn) + '" data-es="' + esc(g.descEs) + '" class="text-light text-sm mb-4">' + esc(g.descEn) + '</p>' +
                     btn +
                     '</div></div>';
@@ -406,6 +538,7 @@
             const frame = document.getElementById('gameFramePopup');
 
             title.textContent = game.title;
+            frame.title = game.title;
             frame.src = game.iframe;
 
             popup.classList.remove('hidden');

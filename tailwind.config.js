@@ -1,15 +1,8 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
   content: [
-    "./index.html",
-    "./about-us.html",
-    "./contact.html",
-    "./guestbook.html",
-    "./maidhen.html",
-    "./pies-frescos.html",
-    "./retro-reviews.html",
-    "./ut99.html",
-    "./emulators/vircon32web/Vircon32Web.html"
+    "./*.html",
+    "./emulators/vircon32web/*.html"
   ],
   theme: {
     extend: {
