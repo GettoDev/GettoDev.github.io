@@ -473,7 +473,8 @@
 
             function card(g, wip) {
                 var disabled = !!g.disabled;
-                var badge = wip ? '<div data-en="Beta" data-es="Beta" class="absolute top-4 right-4 bg-accent text-white px-3 py-1 rounded-full text-sm font-semibold">Beta</div>'
+                var badgeText = (g.status === 'alpha') ? 'Alpha' : 'Beta';
+                var badge = wip ? '<div data-en="' + badgeText + '" data-es="' + badgeText + '" class="absolute top-4 right-4 bg-accent text-white px-3 py-1 rounded-full text-sm font-semibold">' + badgeText + '</div>'
                     : (disabled ? '<div data-en="Unavailable" data-es="No disponible" class="absolute top-4 right-4 bg-gray-600 text-white px-3 py-1 rounded-full text-sm font-semibold">Unavailable</div>' : '');
                 var border = wip ? 'border-accent/30' : 'border-primary/30';
                 var shadow = wip ? 'hover:shadow-magenta/50' : 'hover:shadow-accent/50';
