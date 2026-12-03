@@ -12,6 +12,9 @@ config.local.php
 # Assets de audio locales de nullpointer (no versionar)
 games/nullpointer/audio/
 
+# Reglas locales para agentes (no versionar)
+AGENTS.md
+
 # SO / editores
 Thumbs.db
 .DS_Store

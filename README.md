@@ -13,7 +13,7 @@ A fully static site (no backend required for the frontend) that showcases the st
 - **VirCon32 Web Emulator** — a web port of the 32-bit Vircon virtual console, with a curated selection of homebrew ROMs
 - **NullPointer.Type (PALUGO)** — a Rust + WebAssembly shoot-em-up with online leaderboards
 - **Legacy game showcases** — Maidhen and Pies Frescos tribute pages
-- **Retro reviews, UT99 mod, guestbook (SmartGB) and contact pages** — all bilingual (English / Español via `?lang=es`)
+- **Guestbook (SmartGB) and contact pages** — all bilingual (English / Español via `?lang=es`)
 
 ## Games
 
@@ -30,11 +30,7 @@ A fully static site (no backend required for the frontend) that showcases the st
 | Brum Brum Carrera | Godot 3.6.2 → HTML5/WASM | In development (alpha) |
 | Super Robot X | Godot 4.3 → HTML5/WASM | In development (beta) |
 
-Engine versions verified against the `.wasm` binaries and `.pck` headers in `games/<id>/`. Godot 3 exports ship `index.pck` format v1; Godot 4 exports use format v2.
-
-Each catalog game has a root-level landing page (`bubblaboing.html`, `nullpointer.html`, etc.) generated from [`data/games.js`](data/games.js) — the single source of truth for title, descriptions, keywords, controls, thumbnail and iframe path. Game builds live in `games/<id>/` (`index.html` + `.pck`/`.wasm` for Godot, `pkg/` for wasm-bindgen).
-
-`games/deltawave/` contains a standalone vanilla-JS canvas prototype that is intentionally not listed in the catalog.
+Game metadata (descriptions, controls, thumbnails, iframes) lives in a single source of truth: [`data/games.js`](data/games.js). Adding a game only requires a new entry there plus its build output in `games/<id>/`.
 
 ## Tech stack
 
@@ -73,48 +69,8 @@ Each catalog game has a root-level landing page (`bubblaboing.html`, `nullpointe
 ├── tailwind.config.js       # Custom palette + animations
 ├── sitemap.xml / robots.txt / ads.txt   # SEO
 ├── .htaccess                # WebP mime type (Apache/WAMP local dev)
-├── AGENTS.md                # Project rules for AI agents
 └── package.json             # Only build tooling (Tailwind)
 ```
-
-## Getting started
-
-### Requirements
-
-- Node.js (for the Tailwind build only)
-- Any static file server or Apache (the site is developed under WAMP)
-
-### Run locally
-
-```bash
-git clone https://github.com/GettoDev/GettoDev.github.io.git
-cd GettoDev.github.io
-npm install
-npm run build      # compiles input.css → output.css
-```
-
-Then serve the folder with any static server, e.g.:
-
-```bash
-npx serve .
-# or with Python: python -m http.server 8000
-```
-
-Open `http://localhost:8000` (or your WAMP vhost) and everything works offline — games, emulator and ROMs are all self-hosted.
-
-> `output.css` is committed, so the site also works without running the build. Re-run `npm run build` after changing `input.css`, `tailwind.config.js` or adding new HTML files.
-
-## ROM selection
-
-`roms/` ships a curated set of 7 VirCon32 homebrew titles (~210 MB total). The quick-load buttons in `emulators/vircon32web/Vircon32Web.html` are kept in sync with the files on disk — if you add or remove a `.v32`, update the button list accordingly. Note GitHub's 100 MB per-file limit when adding new ROMs.
-
-## Leaderboard backend (external)
-
-NullPointer.Type saves scores through a PHP + MySQL backend deployed on alwaysdata (`guardar`, `obtener`, `ranking` endpoints). The PHP sources are **not** in this repository — the static site only contains the compiled `games/nullpointer/pkg/` wasm-bindgen output, which calls the remote API. Do not commit `*.php` or `config.local.php` files.
-
-## Deployment
-
-The site is served by **GitHub Pages** directly from this repository (`main` branch). Push to `main` and Pages rebuilds automatically.
 
 ## Connect
 
