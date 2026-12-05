@@ -1053,6 +1053,12 @@ video {
   margin-bottom: calc(0.75rem * var(--tw-space-y-reverse));
 }
 
+.space-y-6 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(1.5rem * var(--tw-space-y-reverse));
+}
+
 .space-y-8 > :not([hidden]) ~ :not([hidden]) {
   --tw-space-y-reverse: 0;
   margin-top: calc(2rem * calc(1 - var(--tw-space-y-reverse)));
@@ -1174,6 +1180,11 @@ video {
 
 .border-yellow-500\/40 {
   border-color: rgb(234 179 8 / 0.4);
+}
+
+.border-l-accent {
+  --tw-border-opacity: 1;
+  border-left-color: rgb(95 52 117 / var(--tw-border-opacity, 1));
 }
 
 .border-t-accent {
