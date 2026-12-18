@@ -791,6 +791,10 @@ video {
   height: 90vh;
 }
 
+.h-auto {
+  height: auto;
+}
+
 .h-fit {
   height: -moz-fit-content;
   height: fit-content;
@@ -1053,12 +1057,6 @@ video {
   margin-bottom: calc(0.75rem * var(--tw-space-y-reverse));
 }
 
-.space-y-6 > :not([hidden]) ~ :not([hidden]) {
-  --tw-space-y-reverse: 0;
-  margin-top: calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));
-  margin-bottom: calc(1.5rem * var(--tw-space-y-reverse));
-}
-
 .space-y-8 > :not([hidden]) ~ :not([hidden]) {
   --tw-space-y-reverse: 0;
   margin-top: calc(2rem * calc(1 - var(--tw-space-y-reverse)));
@@ -1182,11 +1180,6 @@ video {
   border-color: rgb(234 179 8 / 0.4);
 }
 
-.border-l-accent {
-  --tw-border-opacity: 1;
-  border-left-color: rgb(95 52 117 / var(--tw-border-opacity, 1));
-}
-
 .border-t-accent {
   --tw-border-opacity: 1;
   border-top-color: rgb(95 52 117 / var(--tw-border-opacity, 1));
@@ -1258,6 +1251,10 @@ video {
 
 .bg-yellow-500\/20 {
   background-color: rgb(234 179 8 / 0.2);
+}
+
+.bg-\[linear-gradient\(90deg\2c \#0000d8\2c \#ff0000\2c \#ff00ff\2c \#00ffff\2c \#00ff00\2c \#ffff00\)\] {
+  background-image: linear-gradient(90deg,#0000d8,#ff0000,#ff00ff,#00ffff,#00ff00,#ffff00);
 }
 
 .bg-gradient-to-b {
@@ -1844,6 +1841,10 @@ video {
 
 .hover\:opacity-100:hover {
   opacity: 1;
+}
+
+.hover\:opacity-70:hover {
+  opacity: 0.7;
 }
 
 .hover\:shadow-2xl:hover {
